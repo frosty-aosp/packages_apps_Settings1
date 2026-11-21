@@ -21,7 +21,7 @@
     <string name="selinux_status_disabled">Deaktiveret</string>
     <string name="selinux_status_permissive">Lempelig</string>
     <string name="selinux_status_enforcing">Streng</string>
-    <string name="aicp_version_title">AICP-Oplevelse</string>
-    <string name="aicpextras_title">AICP-Ekstra</string>
+    <string name="aicp_version_title">Frosty-Oplevelse</string>
+    <string name="aicpextras_title">Frosty-Ekstra</string>
     <string name="aicpextras_summary">ROM-tilpasning</string>
 </resources>

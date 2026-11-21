@@ -21,7 +21,7 @@
     <string name="selinux_status_disabled">비활성화됨</string>
     <string name="selinux_status_permissive">허용</string>
     <string name="selinux_status_enforcing">Enforcing (사용)</string>
-    <string name="aicp_version_title">AICP 경험</string>
-    <string name="aicpextras_title">AICP Extras</string>
+    <string name="aicp_version_title">Frosty 경험</string>
+    <string name="aicpextras_title">Frosty Extras</string>
     <string name="aicpextras_summary">ROM 사용자 설정</string>
 </resources>

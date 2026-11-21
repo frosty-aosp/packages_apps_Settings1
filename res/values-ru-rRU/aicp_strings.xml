@@ -21,8 +21,8 @@
     <string name="selinux_status_disabled">Отключено</string>
     <string name="selinux_status_permissive">Только предупреждение</string>
     <string name="selinux_status_enforcing">Блокировка</string>
-    <string name="aicp_version_title">Опыт использования AICP</string>
-    <string name="aicpextras_title">AICP Extras</string>
+    <string name="aicp_version_title">Опыт использования Frosty</string>
+    <string name="aicpextras_title">Frosty Extras</string>
     <string name="aicpextras_summary">Настройка прошивки</string>
     <string name="app_volume">Громкость приложений</string>
     <string name="app_volume_title">Громкость для каждого приложения</string>

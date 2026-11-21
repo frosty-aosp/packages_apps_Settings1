@@ -21,7 +21,7 @@
     <string name="selinux_status_disabled">Uitgeschakeld</string>
     <string name="selinux_status_permissive">Permissive (tolerant)</string>
     <string name="selinux_status_enforcing">Enforcing (strikt)</string>
-    <string name="aicp_version_title">AICP Experience</string>
-    <string name="aicpextras_title">AICP Extras</string>
+    <string name="aicp_version_title">Frosty Experience</string>
+    <string name="aicpextras_title">Frosty Extras</string>
     <string name="aicpextras_summary">ROM aanpassingen</string>
 </resources>

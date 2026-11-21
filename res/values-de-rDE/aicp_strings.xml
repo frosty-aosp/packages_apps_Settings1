@@ -17,14 +17,14 @@
      limitations under the License.
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="aicp_version">AICP Version</string>
+    <string name="aicp_version">Frosty Version</string>
     <string name="selinux_status">SELinux-Status</string>
     <string name="selinux_status_disabled">Deaktiviert</string>
     <string name="selinux_status_permissive">Moderat</string>
     <string name="selinux_status_enforcing">Strikt</string>
-    <string name="aicp_version_title">AICP Version</string>
-    <string name="aicp_version_summary">AICP 16 Edition - 21.2</string>
-    <string name="aicpextras_title">AICP Extras</string>
+    <string name="aicp_version_title">Frosty Version</string>
+    <string name="aicp_version_summary">Frosty 16 Edition - 21.2</string>
+    <string name="aicpextras_title">Frosty Extras</string>
     <string name="aicpextras_summary">ROM-Anpassung</string>
     <string name="app_volume">App-Lautstärke</string>
     <string name="app_volume_title">Lautstärkeregelung pro Anwendung</string>

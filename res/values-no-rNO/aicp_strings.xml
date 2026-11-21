@@ -17,6 +17,6 @@
      limitations under the License.
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="aicp_version_title">AICP Versjon</string>
-    <string name="aicpextras_title">AICP tillegg</string>
+    <string name="aicp_version_title">Frosty Versjon</string>
+    <string name="aicpextras_title">Frosty tillegg</string>
 </resources>

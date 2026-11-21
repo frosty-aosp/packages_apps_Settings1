@@ -21,8 +21,8 @@
     <string name="selinux_status_disabled">Deshabilitado</string>
     <string name="selinux_status_permissive">Permisivo</string>
     <string name="selinux_status_enforcing">Obligatorio</string>
-    <string name="aicp_version_title">Experiencia AICP</string>
-    <string name="aicpextras_title">AICP Extras</string>
+    <string name="aicp_version_title">Experiencia Frosty</string>
+    <string name="aicpextras_title">Frosty Extras</string>
     <string name="aicpextras_summary">Personalización</string>
     <string name="app_volume">Volumen por aplicación</string>
     <string name="app_volume_title">Control de volumen por aplicación</string>

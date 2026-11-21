@@ -21,7 +21,7 @@
     <string name="selinux_status_disabled">لەکارخراوە</string>
     <string name="selinux_status_permissive">ڕێپێدەر</string>
     <string name="selinux_status_enforcing">سەپاندن</string>
-    <string name="aicp_version_title">AICP Experience</string>
-    <string name="aicpextras_title">زیاکراوەکانی Aicp</string>
+    <string name="aicp_version_title">Frosty Experience</string>
+    <string name="aicpextras_title">زیاکراوەکانی Frosty</string>
     <string name="aicpextras_summary">شازدانی ڕۆم</string>
 </resources>

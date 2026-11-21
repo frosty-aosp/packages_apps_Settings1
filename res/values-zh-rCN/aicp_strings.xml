@@ -21,8 +21,8 @@
     <string name="selinux_status_disabled">禁用</string>
     <string name="selinux_status_permissive">许可</string>
     <string name="selinux_status_enforcing">执行</string>
-    <string name="aicp_version_title">AICP 用户体验</string>
-    <string name="aicpextras_title">AICP 额外设置</string>
+    <string name="aicp_version_title">Frosty 用户体验</string>
+    <string name="aicpextras_title">Frosty 额外设置</string>
     <string name="aicpextras_summary">系统自定义</string>
     <string name="app_volume">应用音量</string>
     <string name="app_volume_title">每个应用的音量控制</string>

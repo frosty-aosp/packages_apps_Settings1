@@ -21,8 +21,8 @@
     <string name="selinux_status_disabled">Letiltva</string>
     <string name="selinux_status_permissive">Megengedve</string>
     <string name="selinux_status_enforcing">Kényszerítve</string>
-    <string name="aicp_version_title">AICP Élmény</string>
-    <string name="aicpextras_title">AICP Extrák</string>
+    <string name="aicp_version_title">Frosty Élmény</string>
+    <string name="aicpextras_title">Frosty Extrák</string>
     <string name="aicpextras_summary">ROM testreszabás</string>
     <string name="app_volume">Alkalmazásonkénti hangerő</string>
     <string name="app_volume_title">Hangerőszabályozás alkalmazásonként</string>

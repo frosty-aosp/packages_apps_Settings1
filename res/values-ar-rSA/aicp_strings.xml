@@ -21,7 +21,7 @@
     <string name="selinux_status_disabled">معّطل</string>
     <string name="selinux_status_permissive">متساهل</string>
     <string name="selinux_status_enforcing">فرض</string>
-    <string name="aicp_version_title">AICP Experience</string>
-    <string name="aicpextras_title">إضافات Aicp</string>
+    <string name="aicp_version_title">Frosty Experience</string>
+    <string name="aicpextras_title">إضافات Frosty</string>
     <string name="aicpextras_summary">إعدادات مخصصة</string>
 </resources>

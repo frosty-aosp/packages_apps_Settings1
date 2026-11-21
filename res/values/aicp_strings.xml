@@ -19,7 +19,7 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
 
     <!-- AICP version -->
-    <string name="aicp_version">AICP version</string>
+    <string name="aicp_version">Frosty version</string>
 
     <!-- SELinux Status -->
     <string name="selinux_status">SELinux status</string>
@@ -28,9 +28,9 @@
     <string name="selinux_status_enforcing">Enforcing</string>
 
     <!-- AıcpExtras -->
-    <string name="aicp_version_title">AICP Experience</string>
-    <string name="aicp_version_summary">AICP 15 Edition - 20.0</string>
-    <string name="aicpextras_title">AICP Extras</string>
+    <string name="aicp_version_title">Frosty Experience</string>
+    <string name="aicp_version_summary">Frosty Experience</string>
+    <string name="aicpextras_title">Frosty Extras</string>
     <string name="aicpextras_summary">ROM customization</string>
      <string name="menu_key_ae" translatable="false">top_level_ae</string>
 

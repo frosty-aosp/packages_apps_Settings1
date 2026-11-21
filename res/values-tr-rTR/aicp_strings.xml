@@ -21,8 +21,8 @@
     <string name="selinux_status_disabled">Devre dışı</string>
     <string name="selinux_status_permissive">Permissive (Serbest)</string>
     <string name="selinux_status_enforcing">Enforcing (Zorunlu)</string>
-    <string name="aicp_version_title">AICP Experience</string>
-    <string name="aicpextras_title">AICP Extras</string>
+    <string name="aicp_version_title">Frosty Experience</string>
+    <string name="aicpextras_title">Frosty Extras</string>
     <string name="aicpextras_summary">Rom özelleştirmeleri</string>
     <string name="app_volume">Uygulama ses seviyesi</string>
     <string name="app_volume_title">Uygulama başına ses kontrolü</string>

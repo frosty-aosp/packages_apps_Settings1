@@ -17,14 +17,14 @@
      limitations under the License.
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="aicp_version">Versi AICP</string>
+    <string name="aicp_version">Versi Frosty</string>
     <string name="selinux_status">Status SELinux</string>
     <string name="selinux_status_disabled">Dimatikan</string>
     <string name="selinux_status_permissive">Tidak wajib</string>
     <string name="selinux_status_enforcing">Wajib</string>
-    <string name="aicp_version_title">Versi AICP</string>
-    <string name="aicp_version_summary">Edisi AICP 16 - 21.2</string>
-    <string name="aicpextras_title">AICP Extras</string>
+    <string name="aicp_version_title">Versi Frosty</string>
+    <string name="aicp_version_summary">Edisi Frosty 16 - 21.2</string>
+    <string name="aicpextras_title">Frosty Extras</string>
     <string name="aicpextras_summary">Kustomisasi ROM</string>
     <string name="app_volume">Volume aplikasi</string>
     <string name="app_volume_title">Kontrol volume per-aplikasi</string>

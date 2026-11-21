@@ -21,8 +21,8 @@
     <string name="selinux_status_disabled">已停用</string>
     <string name="selinux_status_permissive">全部許可</string>
     <string name="selinux_status_enforcing">強制執行</string>
-    <string name="aicp_version_title">AICP 體驗</string>
-    <string name="aicpextras_title">Aicp 額外功能</string>
+    <string name="aicp_version_title">Frosty 體驗</string>
+    <string name="aicpextras_title">Frosty 額外功能</string>
     <string name="aicpextras_summary">ROM 自訂</string>
     <string name="app_volume">應用程式音量</string>
     <string name="app_volume_title">個別應用程式音量</string>
